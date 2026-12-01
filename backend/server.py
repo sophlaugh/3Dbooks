@@ -10,12 +10,17 @@ app=FastAPI(title="3Dbooks local intelligence engine",version="0.4.0")
 books={}
 lock=Lock()
 ROOT=Path(__file__).resolve().parent.parent
-@app.get("/")
-def index():
-    fp=ROOT/"prototype"/"automated.html"
-    if not fp.exists():fp=Path(__file__).resolve().parent/"prototype"/"automated.html"
+def reader_file(name: str):
+    fp=ROOT/"prototype"/name
+    if not fp.exists():fp=Path(__file__).resolve().parent/"prototype"/name
     if not fp.exists():return {"status":"ready","docs":"/docs"}
     return FileResponse(fp)
+@app.get("/")
+def index():
+    return reader_file("cinematic.html")
+@app.get("/automated")
+def automated():
+    return reader_file("automated.html")
 @app.post("/api/books")
 def upload(file:UploadFile=File(...)):
     try:
