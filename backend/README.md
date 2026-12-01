@@ -14,7 +14,7 @@ cd backend
 python -m uvicorn server:app --host 127.0.0.1 --port 8000
 ```
 
-Open http://127.0.0.1:8000 and select a PDF. The reader receives page plans from the Python API and places the original page image on the book surface, with a separate readable scan below. The 3D engine is loaded from a pinned CDN, requiring an internet connection; uploaded PDFs are not sent to that CDN. Select a PDF page using the jump control, orbit the world, replay the miniature unfolding, or remove the book when finished.
+Open http://127.0.0.1:8000 for the unchanged cinematic reader (v0.3). To explicitly test the separate experimental automation lab, open http://127.0.0.1:8000/automated and select a PDF. The reader receives page plans from the Python API and places the original page image on the book surface, with a separate readable scan below. The 3D engine is loaded from a pinned CDN, requiring an internet connection; uploaded PDFs are not sent to that CDN. Select a PDF page using the jump control, orbit the world, replay the miniature unfolding, or remove the book when finished.
 
 ## Architecture
 
