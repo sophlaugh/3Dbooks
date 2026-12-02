@@ -30,7 +30,7 @@ def demo_epub():
         write("META-INF/container.xml",'<container><rootfiles><rootfile full-path="book.opf"/></rootfiles></container>')
         manifest="".join(f'<item id="c{i}" href="c{i}.xhtml" media-type="application/xhtml+xml"/>' for i in range(len(DEMO)))
         spine="".join(f'<itemref idref="c{i}"/>' for i in range(len(DEMO)))
-        write("book.opf",f'<package version="3.0"><metadata><title>The Observatory Notebook</title><creator>3Dbooks Studio</creator></metadata><manifest>{manifest}</manifest><spine>{spine}</spine></package>')
+        write("book.opf",f'<package version="3.0"><metadata><title>The Observatory Notebook</title><creator>3Dbooks</creator></metadata><manifest>{manifest}</manifest><spine>{spine}</spine></package>')
         for i,(title,text) in enumerate(DEMO):
             write(f"c{i}.xhtml",f'<html xmlns="http://www.w3.org/1999/xhtml"><body><h1>{html.escape(title)}</h1><p>{html.escape(text)}</p></body></html>')
     return buf.getvalue()
