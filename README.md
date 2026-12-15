@@ -67,3 +67,7 @@ The established cinematic prototype and engineering research branches remain ava
 - [Mermaid](https://github.com/mermaid-js/mermaid): structured diagrams from explicit text definitions, for scholarly concepts.
 
 The proposed pipeline extracts explicit source descriptions and produces a scene prompt, either an illustration, a structured diagram, or a 3D asset. It retains a passage anchor, model metadata and reviewer feedback. Generation is optional and cached. No remote processing of uploaded text without consent. ElevenLabs narration is a proposed optional service using the owner-selected voice; current read-aloud uses browser speech synthesis. Provider charges and public distribution rights must be checked before enabling an owner-funded free-to-reader service.
+
+## License
+
+Source code is released under the [MIT License](LICENSE). The bundled short story and other written or visual content remain © 2026 Sophy M. Laughing. Third-party dependencies keep their own licenses; PyMuPDF in particular is AGPL-3.0 or commercially licensed.
