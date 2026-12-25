@@ -4,13 +4,9 @@
 
 3Dbooks is an independent project by Dr. Sophy M. Laughing exploring how original books, textbooks and scholarly works can become immersive, interactive learning environments. The goal is to retain the source text while adding cinematic and three-dimensional companion worlds, interpretable concepts, and reader-driven exploration.
 
-## Try the private hosted reader
-
-[Open 3Dbooks](https://living-books-studio.sophlaugh.chatgpt.site). The hosted browser-only edition stores books and progress on your device. The local Python version is separately maintained.
-
 ## Run the application
 
-The first integrated local reader is available on this branch. Python 3.11+ is recommended. On macOS/Linux:
+The integrated local reader is in this repository. Python 3.11+ is recommended. On macOS/Linux:
 
 ```bash
 git clone https://github.com/sophlaugh/3Dbooks.git
